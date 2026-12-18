@@ -1,0 +1,17 @@
+[INFO] [launch]: All log files can be found below /home/ros/.ros/log/2026-12-18-15-50-15-025859-u22-4590
+[INFO] [launch]: Default logging verbosity is set to INFO
+test_publishes_status_with_increasing_seq (test_status_publisher_launch.TestStatusPublisher) ... [INFO] [status_publisher-1]: process started with pid [4592]
+[status_publisher-1] [INFO] [1797580215.241214628] [status_publisher]: status_publisher up: state=IDLE rate=5.0Hz
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.792s
+
+OK
+[INFO] [status_publisher-1]: sending signal 'SIGINT' to process[status_publisher-1]
+[INFO] [status_publisher-1]: process has finished cleanly [pid 4592]
+
+----------------------------------------------------------------------
+Ran 0 tests in 0.000s
+
+OK

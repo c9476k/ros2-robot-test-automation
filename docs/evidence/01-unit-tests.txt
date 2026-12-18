@@ -1,0 +1,14 @@
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-6.2.5, py-1.10.0, pluggy-0.13.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/ros/ros2_ws/src/robot_test_demo
+plugins: launch-testing-ros-0.19.14, ament-flake8-0.12.15, ament-xmllint-0.12.15, launch-testing-1.0.15, ament-pep257-0.12.15, ament-lint-0.12.15, ament-copyright-0.12.15, colcon-core-0.21.3, cov-3.0.0
+collecting ... collected 5 items
+
+test/test_state_machine.py::test_normal_transition PASSED                [ 20%]
+test/test_state_machine.py::test_illegal_transition_rejected PASSED      [ 40%]
+test/test_state_machine.py::test_unknown_state_rejected PASSED           [ 60%]
+test/test_state_machine.py::test_safe_stop_always_reachable_from_running PASSED [ 80%]
+test/test_state_machine.py::test_rate_validation PASSED                  [100%]
+
+============================== 5 passed in 0.01s ===============================
